@@ -1,0 +1,68 @@
+
+---
+
+# ✅ **.gitignore recomendado para proyectos Power BI + CSV**
+
+Este `.gitignore` está optimizado para:
+
+- Power BI
+- CSV/Excel
+- Archivos temporales de Windows
+- Carpetas invisibles que no deben subir al repo
+
+---
+
+```gitignore
+# ============================
+# Power BI / Power Query
+# ============================
+*.pbix.tmp
+*.pbit.tmp
+*.pbitsettings
+*.cache
+
+# ============================
+# Datos temporales
+# ============================
+*.tmp
+*.bak
+*.log
+
+# ============================
+# Archivos del sistema
+# ============================
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ============================
+# Carpetas ocultas de Windows
+# ============================
+$RECYCLE.BIN/
+
+# ============================
+# Python (si usás análisis externo)
+# ============================
+__pycache__/
+*.pyc
+.env/
+
+# ============================
+# Visual Studio Code (si usás)
+# ============================
+.vscode/
+.history/
+
+# ============================
+# Git
+# ============================
+.git/*
+!.gitignore
+
+# ============================
+# Carpetas que NO querés subir
+# (podés agregarlas a elección)
+# ============================
+/data/raw/
+/data/processed/
+/export/
